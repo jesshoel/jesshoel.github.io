@@ -1,0 +1,16 @@
+# Top navigation bar. Order here controls order in the header.
+main:
+  - title: "Home"
+    url: /
+
+  - title: "Research"
+    url: /research/
+
+  - title: "Teaching & Mentoring"
+    url: /teaching-mentoring/
+
+  - title: "The Liberal Arts Ledger"
+    url: /writing/
+
+  - title: "About"
+    url: /about/
