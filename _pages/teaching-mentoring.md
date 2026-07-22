@@ -14,7 +14,8 @@ CeMENT mentoring workshop for women economists at liberal arts institutions.
 ## For students
 
 - **[Senior Thesis](/thesis/)** — resources, examples, and writing guides for economics thesis students.
-- **[Academic Advising](/advising/)** — course planning, preparing for an economics PhD, pre-doctoral fellowships, and jobs in economics and international development.
+- **[Academic Advising](/advising/)** — course planning.
+- **[Considering an Economics PhD?](/econ-phd-advice/)** — preparing for an economics PhD, pre-doctoral fellowships, and jobs in economics and international development.
 
 ## Mentoring junior faculty
 

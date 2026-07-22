@@ -5,6 +5,9 @@ excerpt: "Associate Professor of Economics, Colorado College"
 author_profile: true
 redirect_from:
   - /home/
+  - /about/
+  - /page-cv/
+  - /about.html
 ---
 
 I am an Associate Professor in the Department of Economics and Business at
@@ -19,9 +22,7 @@ Innovations for Poverty Action–Kenya, and a Research Assistant at the Federal
 Reserve Board. I hold a PhD and MA in Economics from the University of Michigan
 and a BA in Math and Economics from Reed College.
 
-- Read about my **[research and publications](/research/)**.
-- Explore my notes on **[teaching, advising, and mentoring](/teaching-mentoring/)**.
-- Follow my writing at **[The Liberal Arts Ledger](/writing/)**.
+**Curriculum Vitae:** [download the PDF](/files/Hoel_CV.pdf)
 
 <i class="fas fa-fw fa-envelope" aria-hidden="true"></i>
 [jhoel@coloradocollege.edu](mailto:jhoel@coloradocollege.edu)

@@ -16,14 +16,15 @@ All page content lives in `_pages/` as Markdown files. Site-wide settings
 
 | Page | File |
 |------|------|
-| Home | `_pages/home.md` |
+| Home (incl. bio/CV) | `_pages/home.md` |
 | Research | `_pages/research.md` |
 | Teaching & Mentoring (hub) | `_pages/teaching-mentoring.md` |
 | Senior Thesis | `_pages/thesis.md` |
 | Academic Advising | `_pages/advising.md` |
+| Considering an Economics PhD? | `_pages/econ-phd-advice.md` |
 | Mentoring pages | `_pages/mentoring-*.md` |
 | The Liberal Arts Ledger | `_pages/writing.md` |
-| About | `_pages/about.md` |
+| Data | `_pages/data.md` |
 
 Images go in `images/`, downloadable files (CV, etc.) in `files/`.
 
