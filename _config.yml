@@ -11,9 +11,7 @@ title                    : "Jessica B. Hoel"
 title_separator          : "-"
 name                     : &name "Jessica B. Hoel"
 description              : &description "Jessica B. Hoel — Associate Professor of Economics at Colorado College. Applied microeconomist specializing in experimental methods, household decision-making, and development economics."
-# NOTE: while testing on GitHub Pages this is https://jesshoel.github.io
-# On Friday's DNS cutover, change this to https://jessicabhoel.com
-url                      : https://jesshoel.github.io
+url                      : https://jessicabhoel.com
 baseurl                  : ""
 repository               : "jesshoel/jesshoel.github.io"
 
